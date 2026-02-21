@@ -8,7 +8,7 @@ import {getFirestore}  from "firebase/firestore";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAhv-9TQCEhikZ1fd7PXprUcwZeAA36zmQ",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: "innovators-hub-music-e2789.firebaseapp.com",
   projectId: "innovators-hub-music-e2789",
   storageBucket: "innovators-hub-music-e2789.firebasestorage.app",
