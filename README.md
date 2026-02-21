@@ -1,12 +1,20 @@
-# React + Vite
+🎵 Music Streaming Web App
+A modern, responsive music streaming platform built with React and Tailwind CSS, featuring a seamless user interface and real-time data integration via Firebase.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 Live link-> https://innovators-hub-music-e2789.web.app
+🚀 Features
 
-Currently, two official plugins are available:
+Responsive Design: Fully optimized for desktop, tablet, and mobile devices using Tailwind CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Dynamic Playback: Smooth transitions and interactive components for an immersive listening experience.
 
-## Expanding the ESLint configuration
+Firebase Integration: High-performance hosting and real-time deployment.
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Tech Stack
+Frontend: React.js, JavaScript (ES6+)
+
+Styling: Tailwind CSS (Utility-first CSS)
+
+Backend/Hosting: Firebase
+
+Icons: Lucide-React / FontAwesome 
